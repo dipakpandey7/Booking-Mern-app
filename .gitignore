@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+uploads/*
+!uploads/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test
+coverage/
+
+# MongoDB memory server
+.global-mongodb/
